@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="trig-figure" width="400" height="210" viewBox="0 0 400 210">
+  <defs>
+    <clipPath id="trig-__clipPath-0">
+      <rect x="100.0" y="5.0" width="200.0" height="200.0"/>
+    </clipPath>
+    <clipPath id="trig-__clipPath-1">
+      <rect x="100.0" y="5.0" width="200.0" height="200.0"/>
+    </clipPath>
+  </defs>
+  <g id="trig-grid-axes">
+    <g id="trig-grid" stroke="black" stroke-width="1">
+      <line x1="100.0" y1="205.0" x2="100.0" y2="5.0"/>
+      <line x1="125.0" y1="205.0" x2="125.0" y2="5.0"/>
+      <line x1="150.0" y1="205.0" x2="150.0" y2="5.0"/>
+      <line x1="175.0" y1="205.0" x2="175.0" y2="5.0"/>
+      <line x1="200.0" y1="205.0" x2="200.0" y2="5.0"/>
+      <line x1="225.0" y1="205.0" x2="225.0" y2="5.0"/>
+      <line x1="250.0" y1="205.0" x2="250.0" y2="5.0"/>
+      <line x1="275.0" y1="205.0" x2="275.0" y2="5.0"/>
+      <line x1="300.0" y1="205.0" x2="300.0" y2="5.0"/>
+      <line x1="100.0" y1="205.0" x2="300.0" y2="205.0"/>
+      <line x1="100.0" y1="171.7" x2="300.0" y2="171.7"/>
+      <line x1="100.0" y1="138.3" x2="300.0" y2="138.3"/>
+      <line x1="100.0" y1="105.0" x2="300.0" y2="105.0"/>
+      <line x1="100.0" y1="71.7" x2="300.0" y2="71.7"/>
+      <line x1="100.0" y1="38.3" x2="300.0" y2="38.3"/>
+      <line x1="100.0" y1="5.0" x2="300.0" y2="5.0"/>
+    </g>
+    <g id="trig-axes" stroke="black" stroke-width="2">
+      <line id="trig-__line-16" x1="100.0" y1="105.0" x2="300.0" y2="105.0" stroke="black" stroke-width="2"/>
+      <g>
+        <line id="trig-__line-17" x1="150.0" y1="108.0" x2="150.0" y2="102.0"/>
+        <line id="trig-__line-18" x1="250.0" y1="108.0" x2="250.0" y2="102.0"/>
+      </g>
+      <line id="trig-__line-19" x1="200.0" y1="205.0" x2="200.0" y2="5.0" stroke="black" stroke-width="2"/>
+      <g>
+        <line id="trig-__line-20" x1="197.0" y1="171.7" x2="203.0" y2="171.7"/>
+        <line id="trig-__line-21" x1="197.0" y1="38.3" x2="203.0" y2="38.3"/>
+      </g>
+    </g>
+    <g id="trig-__label-0" transform="translate(296.0,101.0) translate(-8.5,-13.0)">
+      <g id="trig-__g-0">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="8.488px" height="12.960px" role="img" focusable="false" viewBox="0 -705 469 716" x="0.0" y="0.0">
+          <defs>
+            <path id="trig-MJX-2-NCM-I-1D703" d="M164-11C209-11 256 16 302 70C382 163 455 335 455 498C455 539 448 582 434 625C416 678 382 705 333 705C288 705 243 678 196 624C116 532 42 360 42 196C42 94 75-11 164-11M332 675C365 675 382 637 382 560C382 517 372 452 352 367L155 367C180 460 204 529 229 574C266 641 301 675 332 675M145 327L341 327C322 246 299 181 274 132C235 57 199 19 164 19C131 19 115 58 115 135C115 185 125 249 145 327Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="greekletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\theta" data-semantic-speech="theta">
+                <use data-c="1D703" xlink:href="#trig-MJX-2-NCM-I-1D703"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="trig-__label-1" transform="translate(204.0,9.0) translate(0.0,-0.0)">
+      <g id="trig-__g-1">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.712px" width="8.872px" height="11.712px" role="img" focusable="false" viewBox="0 -442 490 647" x="0.0" y="0.0">
+          <defs>
+            <path id="trig-MJX-3-NCM-I-1D466" d="M163 442C118 442 83 417 58 367C39 328 29 301 29 286C29 277 34 272 45 272C59 272 60 278 64 293C87 372 119 412 160 412C173 412 180 403 180 385C180 369 175 346 164 317C126 214 107 145 107 108C107 32 154-13 231-13C264-13 295-1 323 23C288-109 233-175 158-175C124-175 101-164 89-142C129-140 149-121 149-85C149-60 136-47 109-47C72-47 50-78 50-115C50-170 100-205 158-205C273-205 367-99 392-1L486 377C489 388 490 396 490 401C490 421 479 431 458 431C442 431 429 423 420 408C414 387 409 369 406 354L342 97C332 61 279 16 234 16C196 16 177 41 177 92C177 134 194 198 227 284C240 319 247 343 247 357C247 406 212 442 163 442Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:y" data-semantic-speech="y">
+                <use data-c="1D466" xlink:href="#trig-MJX-3-NCM-I-1D466"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="trig-__label-2" transform="translate(150.0,116.0) translate(-12.2,-0.0)">
+      <g id="trig-__g-2">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -1.504px" width="24.400px" height="12.056px" role="img" focusable="false" viewBox="0 -583 1348 666" x="0.0" y="0.0">
+          <defs>
+            <path id="trig-MJX-4-NCM-N-2212" d="M698 270L80 270C64 270 56 263 56 250C56 237 64 230 80 230L698 230C714 230 722 237 722 250C722 262 710 270 698 270Z"/>
+            <path id="trig-MJX-4-NCM-I-1D70B" d="M524 431L194 431C153 431 117 415 88 384C74 369 27 305 27 292C31 285 31 279 43 279C50 279 56 283 62 292C94 341 135 366 184 366L235 366C212 279 170 172 110 45C105 33 102 24 102 19C102-1 113-11 134-11C153-11 167 0 176 21C194 78 207 122 214 152L269 366L372 366C345 247 331 164 331 117C331 68 342-11 379-11C400-11 423 9 423 30C423 35 421 43 417 53C398 100 389 153 389 214C389 261 395 312 406 366L515 366C550 366 567 378 567 403C567 426 549 431 524 431Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math" data-semantic-type="prefixop" data-semantic-role="negative" data-semantic-annotation="clearspeak:simple;depth:1" data-semantic-id="2" data-semantic-children="1" data-semantic-content="0" data-semantic-attributes="latex:-\pi" data-semantic-speech="negative pi">
+              <g data-mml-node="mo" data-semantic-type="operator" data-semantic-role="subtraction" data-semantic-annotation="nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:-" data-semantic-operator="prefixop,−" data-semantic-speech="minus">
+                <use data-c="2212" xlink:href="#trig-MJX-4-NCM-N-2212"/>
+              </g>
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="greekletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:\pi" data-semantic-speech="pi" transform="translate(778,0)">
+                <use data-c="1D70B" xlink:href="#trig-MJX-4-NCM-I-1D70B"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="trig-__label-3" transform="translate(250.0,116.0) translate(-5.2,-0.0)">
+      <g id="trig-__g-3">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="10.320px" height="8.000px" role="img" focusable="false" viewBox="0 -431 570 442" x="0.0" y="0.0">
+          <defs>
+            <path id="trig-MJX-5-NCM-I-1D70B" d="M524 431L194 431C153 431 117 415 88 384C74 369 27 305 27 292C31 285 31 279 43 279C50 279 56 283 62 292C94 341 135 366 184 366L235 366C212 279 170 172 110 45C105 33 102 24 102 19C102-1 113-11 134-11C153-11 167 0 176 21C194 78 207 122 214 152L269 366L372 366C345 247 331 164 331 117C331 68 342-11 379-11C400-11 423 9 423 30C423 35 421 43 417 53C398 100 389 153 389 214C389 261 395 312 406 366L515 366C550 366 567 378 567 403C567 426 549 431 524 431Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="greekletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\pi" data-semantic-speech="pi">
+                <use data-c="1D70B" xlink:href="#trig-MJX-5-NCM-I-1D70B"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="trig-__label-4" transform="translate(189.0,171.7) translate(-15.1,-6.0)">
+      <g id="trig-__g-4">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+          <defs>
+            <path id="trig-MJX-6-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="trig-MJX-6-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-1}" data-semantic-speech="minus 1">
+                <use data-c="2D" xlink:href="#trig-MJX-6-NCM-N-2D"/>
+                <use data-c="31" xlink:href="#trig-MJX-6-NCM-N-31" transform="translate(333,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="trig-__label-5" transform="translate(189.0,38.3) translate(-9.0,-6.0)">
+      <g id="trig-__g-5">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+          <defs>
+            <path id="trig-MJX-7-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{1}" data-semantic-speech="1">
+                <use data-c="31" xlink:href="#trig-MJX-7-NCM-N-31"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <path id="trig-graph" stroke="blue" stroke-width="2" fill="none" d="M 100.0 105.0 L 102.0 96.6 L 104.0 88.4 L 106.0 80.5 L 108.0 72.9 L 110.0 65.8 L 112.0 59.4 L 114.0 53.6 L 116.0 48.7 L 118.0 44.7 L 120.0 41.6 L 122.0 39.5 L 124.0 38.5 L 126.0 38.5 L 128.0 39.5 L 130.0 41.6 L 132.0 44.7 L 134.0 48.7 L 136.0 53.6 L 138.0 59.4 L 140.0 65.8 L 142.0 72.9 L 144.0 80.5 L 146.0 88.4 L 148.0 96.6 L 150.0 105.0 L 152.0 113.4 L 154.0 121.6 L 156.0 129.5 L 158.0 137.1 L 160.0 144.2 L 162.0 150.6 L 164.0 156.4 L 166.0 161.3 L 168.0 165.3 L 170.0 168.4 L 172.0 170.5 L 174.0 171.5 L 176.0 171.5 L 178.0 170.5 L 180.0 168.4 L 182.0 165.3 L 184.0 161.3 L 186.0 156.4 L 188.0 150.6 L 190.0 144.2 L 192.0 137.1 L 194.0 129.5 L 196.0 121.6 L 198.0 113.4 L 200.0 105.0 L 202.0 96.6 L 204.0 88.4 L 206.0 80.5 L 208.0 72.9 L 210.0 65.8 L 212.0 59.4 L 214.0 53.6 L 216.0 48.7 L 218.0 44.7 L 220.0 41.6 L 222.0 39.5 L 224.0 38.5 L 226.0 38.5 L 228.0 39.5 L 230.0 41.6 L 232.0 44.7 L 234.0 48.7 L 236.0 53.6 L 238.0 59.4 L 240.0 65.8 L 242.0 72.9 L 244.0 80.5 L 246.0 88.4 L 248.0 96.6 L 250.0 105.0 L 252.0 113.4 L 254.0 121.6 L 256.0 129.5 L 258.0 137.1 L 260.0 144.2 L 262.0 150.6 L 264.0 156.4 L 266.0 161.3 L 268.0 165.3 L 270.0 168.4 L 272.0 170.5 L 274.0 171.5 L 276.0 171.5 L 278.0 170.5 L 280.0 168.4 L 282.0 165.3 L 284.0 161.3 L 286.0 156.4 L 288.0 150.6 L 290.0 144.2 L 292.0 137.1 L 294.0 129.5 L 296.0 121.6 L 298.0 113.4 L 300.0 105.0" clip-path="url(#trig-__clipPath-1)"/>
+</svg>
