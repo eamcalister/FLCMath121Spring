@@ -93,9 +93,9 @@
     <statement>
         <p>
             Consider the general quadratic function in vertex form
-            <me>
+            <md>
                 q(x) = a(x-h)^2 + k.
-            </me>
+            </md>
             Describe the sequence of transformations, in the correct order, that you use to create <m>q(x)</m> from the parent function <m>g(x) = x^2</m>.
         </p>
     </statement>
@@ -135,23 +135,23 @@
 <example>
     <p>
         Here's another way to find the vertex of a quadratic using simpler functions and shifts. Consider the function
-<me>
+<md>
 h(x) = 2x^2-6x+20. 
-</me>
-We can write this as a vertical shift of the function <me>f(x) = 2x^2-6x</me> upward by <m>20</m> units. Notice that
+</md>
+We can write this as a vertical shift of the function <md>f(x) = 2x^2-6x</md> upward by <m>20</m> units. Notice that
 <md>
     <mrow> f(x) \amp = 2x^2 - 6x</mrow>
     <mrow> \amp = 2x(x-3)</mrow>
 </md>
 
 This means <m>f(x)</m> (from which <m>h(x)</m> came) has easily identified zeros at <m>x=0</m> and <m>x=3</m>. Its vertex lies halfway between them at <m>x=1.5</m>. Then we can compute the <m>y</m>-value of the vertex of <m>f(x)</m> to be 
-<me>
+<md>
 f(1.5) = 2\cdot 1.5 \cdot (-1.5) = -4.5.
-</me>
+</md>
 Thus, the vertex of <m>h(x)</m> is <m>20</m> units higher at <m>y = 15.5</m>. So the vertex form of <m>h(x)</m> is
-<me>
+<md>
 h(x) = 2x^2-6x+20 = 2(x-1.5)^2 + 15.5
-</me>
+</md>
     </p>
 </example>
 
@@ -159,9 +159,9 @@ h(x) = 2x^2-6x+20 = 2(x-1.5)^2 + 15.5
     <statement>
         <p>
             Use the idea from the example given above to put the function
-<me>
+<md>
 h(x) = -3x^2+5x - 7 = -3x\left(x-\frac{5}{3}\right) -7
-</me>
+</md>
 into vertex form.
         </p>
     </statement>

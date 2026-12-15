@@ -44,9 +44,9 @@
          <introduction>
                     <p>
                          Recall the following relationship between radians and degrees:
-                         <me>
+                         <md>
                             1 \text{radian} = \frac{180}{\pi} \text{degrees}.
-                         </me>
+                         </md>
                         
                     </p>
 </introduction>

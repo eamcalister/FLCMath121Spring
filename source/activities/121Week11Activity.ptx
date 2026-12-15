@@ -266,7 +266,7 @@
   <statement>
       
 <p>
-    Use the graph of <m>g(x) = \frac{1}{x}</m>, your knowledge of the graphs of inverse functions, and how graphical transformations work to explain why <me>f(x) = g(x-a) + a</me> is an involution for any value of <m>a</m>.
+    Use the graph of <m>g(x) = \frac{1}{x}</m>, your knowledge of the graphs of inverse functions, and how graphical transformations work to explain why <md>f(x) = g(x-a) + a</md> is an involution for any value of <m>a</m>.
 </p>
   </statement>
 </task>

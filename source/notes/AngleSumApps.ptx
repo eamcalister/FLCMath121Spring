@@ -31,13 +31,13 @@
             <title>Sums of Sinusoids with the Same Period</title>
         <p>
             In the mathematical description of oscillating objects, one frequently encounters functions of the form
-            <me>
+            <md>
                 f(t) = c_1\cos(Bt) + c_2\sin(Bt),
-            </me>
+            </md>
             where <m>c_1</m> and <m>c_2</m> are constants. This is a periodic function with period <m>P = \frac{2\pi}{B}</m>, but we would like to know its amplitude too. To do so, we can write it in the form
-            <me>
+            <md>
                 f(t) = c_1\cos(Bt) + c_2\sin(Bt) = A\sin(Bt + \phi)
-            </me>
+            </md>
             for some constants <m>A</m> and <m>\phi</m>. To see how, let's do an example.
         </p>
         <example>
@@ -54,17 +54,17 @@
                         <mrow> 2 \amp  = A\cos(\phi)</mrow>
                     </md>
                     Thus,
-                    <me>
+                    <md>
                         \tan(\phi) = \frac{A\sin(\phi)}{A\cos(\phi)} = \frac{3}{2}.
-                    </me>
+                    </md>
                     Then we can take <m>\phi = \tan^{-1}(1.5)\approx 0.983</m>. Also,
-                    <me>
+                    <md>
                         A^2 = A^2\sin^2(\phi) + A^2\cos(\phi) = 9 + 4. 
-                    </me>  
+                    </md>  
                     So, we <m>A = \sqrt{13}</m>. Hence,
-                    <me>
+                    <md>
                        f(t) = 3\cos(7t) + 2\sin(7t) = \sqrt{13}\sin(7t + \tan^{-1}(1.5)). 
-                    </me>
+                    </md>
                 </p>
             </statement>
         </example>
@@ -74,13 +74,13 @@
             <title>Writing as a Single Sine</title>
             <p>
                 To write, 
-                <me>
+                <md>
                     f(t) = c_1\cos(Bt) + c_2\sin(Bt)
-                </me>
+                </md>
                 in the form
-                <me>
+                <md>
                     f(t) = A\sin(Bt + \phi)
-                </me>
+                </md>
                 proceed as follows:
                 <ol>
                     <li>
@@ -144,17 +144,17 @@
     <statement>
         <p>
             Suppose we want to solve
-            <me>
+            <md>
                 \cos(4x) + \cos(x) = 0,\ \ 0\leq x \leq \pi.
-            </me>
+            </md>
             We apply the third identity given above to re-write the equation as
-            <me>
+            <md>
                 2\cos\left(\frac{5x}{2}\right)\cos\left(\frac{3x}{2}\right) = 0. 
-            </me>
+            </md>
             This is a factored form, so we can set <m>\cos\left(\frac{5x}{2}\right)</m> and <m>\cos\left(\frac{3x}{2}\right)</m> equal to zero separately on the given domain to obtain
-            <me>
+            <md>
                 x = \frac{\pi}{5},\ \frac{3\pi}{5},\ \pi,\ \frac{\pi}{3}.
-            </me>
+            </md>
             
         </p>
     </statement>
@@ -164,9 +164,9 @@
 <statement>
     <p>
         One really neat application of a sum-to product formula comes when you write a sum of two sinuoidal functions with very close periods as a product. For instance,
-        <me>
+        <md>
             \sin(2t) + \sin(2.1t) = 2\sin(2.05t)\cos(0.05t).
-        </me>
+        </md>
         The factor <m>\sin(2.05t)</m> has a very short period while <m>\cos(0.05t)</m> has a very long period. The result is a graph that looks like the following:
             <image>
     <prefigure label = "beats-graph" xmlns="https://prefigure.org">

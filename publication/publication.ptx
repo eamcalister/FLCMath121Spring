@@ -47,7 +47,7 @@
   <source>
     <!-- Paths to folders containing external assets and generated assets -->
     <!-- relative to your main source file.                               -->
-    <directories external="../assets" generated="../generated-assets" />
+    <!--directories external="../assets" generated="../generated-assets" /-->
 
     <!-- Set which marked elements are included in this version: -->
     <!-- See
@@ -109,6 +109,7 @@
   </latex>
 
   <html embed-button="yes">
+    <brandlogo url="https://www.fortlewis.edu/" source="./FortLewisCollege_FullColor.png"/>
     <!-- A possible attribute for the html tag above is @short-answer-responses, with values either "always" or "graded".  As in: -->
     <!--<html short-answer-responses="always">-->
 
@@ -135,7 +136,7 @@
         exercise-inline="yes"
         exercise-divisional="no"
         exercise-worksheet="no"
-        exercise-readingquestion="no"
+        exercise-reading="no"
       />
 
     <!-- Specify the theme for the html by giving names to     -->

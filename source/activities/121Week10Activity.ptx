@@ -229,9 +229,9 @@
 <introduction>
 <p>
 Now consider the family of polar graphs
-<me>
+<md>
   r = 1 + a\cos(\theta),
-</me>
+</md>
 where <m>a</m> is some number greater than zero. These are called <term>cardioids</term>, because they kind of look like hearts when they're graphed.
 </p>  
 </introduction>

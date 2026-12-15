@@ -78,7 +78,7 @@
 <exercise>
 <introduction>
   <p>
-            Now we will justify the identity <me>\sin(\theta + \phi)  =  \sin(\theta)\cos(\phi)+\cos(\theta)\sin(\phi)</me> using geometry.
+            Now we will justify the identity <md>\sin(\theta + \phi)  =  \sin(\theta)\cos(\phi)+\cos(\theta)\sin(\phi)</md> using geometry.
   </p> 
 
 
@@ -205,13 +205,13 @@
   <statement>
     <p>
       Use the identity
-      <me>
+      <md>
         \sin(\theta + \phi)  =  \sin(\theta)\cos(\phi)+\cos(\theta)\sin(\phi)
-      </me>
+      </md>
       with <m>\phi = \theta</m> to derive the double-angle identity for sine:
-      <me>
+      <md>
         \sin(2\theta) = 2\sin(\theta)\cos(\theta).
-      </me>
+      </md>
       
     </p>
   </statement>
@@ -227,13 +227,13 @@
         <mrow>\cos(\theta-\phi)\amp = \cos(\theta)\cos(\phi) + \sin(\theta)\sin(\phi)  </mrow>
       </md>
       to show that
-      <me>
+      <md>
         \cos(\theta + \phi) + \cos(\theta - \phi) = 2\cos(\theta)\cos(\phi).
-      </me>
+      </md>
       Then let <m>\phi = \theta</m> to derive the double angle identity
-      <me>
+      <md>
         \cos(2\theta) = 2\cos^2(\theta) -1.
-      </me>
+      </md>
       
       </p>
   </statement>

@@ -40,13 +40,13 @@
                 <introduction>
                     <p>
                          Recall that in <xref ref="week1prob3">Week 1 Activity - Exercise</xref>  we found a formula for the exponential function passing through the points <m>(1,4)</m> and <m>(5,12)</m> by solving a system of equations. The formula was 
-                         <me>
+                         <md>
                             f(x) = \frac{4}{\sqrt[4]{3}}(\sqrt[4]{3})^x.
-                         </me>
+                         </md>
                         We can build that same function starting with the base function
-                         <me>
+                         <md>
                             g(x) = 4(3)^x.
-                         </me>
+                         </md>
                         We chose this function because <m>4</m> is the <m>y</m>-value of the initial point (<m>(1,4)</m>) and the <m>3</m> is the <em>ratio</em> of the <m>y</m>-values of the later point over the earlier point (<m>12/4</m>). The graph of <m>g(x)</m> passes through the points <m>(0,4)</m> and <m>(1,12)</m>, and we can apply transformations so that the resulting function passes through the given points <m>(1,4)</m> and <m>(5,12)</m>.
                     </p>
                 </introduction>
@@ -122,13 +122,13 @@
 <statement>
 <p>
     Once you can find a formula for an exponential function that looks like
-    <me>
+    <md>
         f(t) = a\cdot b^{\frac{t-h}{P}}
-    </me>
+    </md>
     recall that you can always replace <m>b</m> with <m>e^{k}</m> where <m>k = \ln(b)</m>. Thus,
-    <me >
+    <md >
         f(t) = a e^{{\frac{k(t-h)}{P}}}.
-    </me>
+    </md>
     Describe the transformations done to the parent function <m>y=e^t</m> to obtain the function <m>f(t)</m> given above.
 </p>
 </statement>
